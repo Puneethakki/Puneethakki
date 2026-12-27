@@ -12,7 +12,7 @@ I enjoy building practical applications using Python, web technologies, and Arti
 - 🐍 Interested in Python Development and Backend Development
 - 🤖 Exploring Generative AI, RAG, MCP, and AI-powered applications
 - 🌐 Learning React and modern web technologies
-- 🚀 Building real-world projects and expanding my technical knowledge
+- 🚀 Building real-world projects and improving my technical skills
 
 ---
 
@@ -23,8 +23,6 @@ I enjoy building practical applications using Python, web technologies, and Arti
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Web Development & Mobile Development**
@@ -75,8 +73,8 @@ An Android application that empowers tribal and rural honey hunters across Karna
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Puneethakki&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puneethakki&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Puneethakki&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Puneethakki&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ---
@@ -84,6 +82,7 @@ An Android application that empowers tribal and rural honey hunters across Karna
 ## 🤝 Connect With Me
 
 - 💻 GitHub: [@Puneethakki](https://github.com/Puneethakki)
+- 💼 LinkedIn: [Puneeth Akki](https://www.linkedin.com/in/puneethakki/)
 
 ---
 
